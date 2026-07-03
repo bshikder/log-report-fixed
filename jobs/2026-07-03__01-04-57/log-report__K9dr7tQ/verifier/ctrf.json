@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783055103.6889784,
+            "stop": 1783055103.7223492
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists_and_is_valid_json_object",
+                "status": "passed",
+                "duration": 0.0013276199999836535,
+                "start": 1783055103.707399,
+                "stop": 1783055103.7090578,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_exact_required_schema",
+                "status": "passed",
+                "duration": 0.0010125119999884191,
+                "start": 1783055103.7092464,
+                "stop": 1783055103.7105098,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests_matches_log_entries",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0011096589998942363,
+                "start": 1783055103.7106805,
+                "stop": 1783055103.719094,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests_matches_log_entries():\n        \"\"\"Criterion 3: total_requests equals the number of non-empty log entries.\"\"\"\n        data = load_report()\n>       assert data[\"total_requests\"] == 6\nE       assert 999 == 6\n\n/tests/test_outputs.py:30: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips_matches_distinct_clients",
+                "status": "passed",
+                "duration": 0.0011432700001705598,
+                "start": 1783055103.7192605,
+                "stop": 1783055103.7207992,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_matches_most_frequent_request_path",
+                "status": "passed",
+                "duration": 0.0008552740001732673,
+                "start": 1783055103.7209618,
+                "stop": 1783055103.7220213,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
